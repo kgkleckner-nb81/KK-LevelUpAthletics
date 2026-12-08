@@ -2704,8 +2704,6 @@ function renderTeamIdentity(){
       if($('#teamJoinStatus')) $('#teamJoinStatus').textContent=m&&m.status==='declined'?'Your last request was declined. You can try again.':m&&m.status==='left'?`You left "${m.teams?.name||'your last team'}". You can join a new team below.`:'';
     }
   }
-  const pathLogo=$('#pathCardTeamLogo');
-  if(pathLogo) pathLogo.innerHTML=teamLogoHTML('team-logo-path',approved?m.teams:null);
   if(!approved) return;
   const heroName=$('#teamHeroName'); if(heroName) heroName.textContent=m.teams?.name||'Your Team';
   const heroLogo=$('#teamHeroLogo'); if(heroLogo) heroLogo.innerHTML=teamLogoHTML('team-logo-hero',m.teams);

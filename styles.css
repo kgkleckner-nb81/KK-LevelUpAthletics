@@ -951,8 +951,6 @@ footer{
 .team-logo{width:120px;height:120px;object-fit:contain}
 .team-logo-fallback{display:flex;align-items:center;justify-content:center;font-family:var(--display);font-weight:800;color:var(--ink);background:linear-gradient(135deg,var(--peach),var(--creamsicle));border:3px solid var(--ink);border-radius:14px}
 .team-logo-hero{width:120px;height:120px;font-size:44px}
-.team-logo-path{width:130px;height:130px;object-fit:contain;align-self:center;margin:25px auto;font-size:48px}
-#pathCardTeamLogo{align-self:center;display:flex;justify-content:center;width:100%}
 .feed-item,.shoutout{padding:12px;border-bottom:1px solid var(--line);display:flex;gap:12px;align-items:center}
 .pending-request-row{padding:12px;border-bottom:1px solid var(--line);display:flex;gap:10px;align-items:center;justify-content:space-between}
 .pending-request-row span{font-weight:600}
@@ -1237,6 +1235,7 @@ button:disabled{opacity:.5;cursor:not-allowed;transform:none!important}
 .icon-athlete       { -webkit-mask-image:url('assets/icons/LUA_Athlete.svg');        mask-image:url('assets/icons/LUA_Athlete.svg'); }
 .icon-team          { -webkit-mask-image:url('assets/icons/LUA_Team.svg');           mask-image:url('assets/icons/LUA_Team.svg'); }
 .icon-arcade        { -webkit-mask-image:url('assets/icons/LUA_Arcade.svg');         mask-image:url('assets/icons/LUA_Arcade.svg'); }
+.icon-coaches       { -webkit-mask-image:url('assets/icons/LUA_Coaches.svg');        mask-image:url('assets/icons/LUA_Coaches.svg'); }
 .icon-clubhouse     { -webkit-mask-image:url('assets/icons/LUA_Clubhouse.svg');      mask-image:url('assets/icons/LUA_Clubhouse.svg'); }
 .icon-daily-checkin { -webkit-mask-image:url('assets/icons/LUA_Daily-Check-In.svg'); mask-image:url('assets/icons/LUA_Daily-Check-In.svg'); }
 .icon-combine       { -webkit-mask-image:url('assets/icons/LUA_Weekly-Combine.svg'); mask-image:url('assets/icons/LUA_Weekly-Combine.svg'); }
